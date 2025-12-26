@@ -1,0 +1,101 @@
+img {
+   width: 120px;
+   height: 40px; 
+}
+.nav-right {
+   display: flex;
+   align-items: center;
+   gap: 20px;
+   color: gray;
+}
+.profile-icon {
+   width: 30px;
+   height: 30px;
+}
+
+.location-icon {
+   width: 30px;
+   height: 30px;
+}
+
+.shopping-icon {
+   width: 30px;
+   height: 30px;
+}
+header {
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+   background-color: rgb(7, 3, 65);
+   padding: 20px;
+   
+}
+a {
+   text-decoration: none;
+   color: rgb(214, 210, 210);
+   font-size: 22px;
+}
+a:hover {
+   color: white;
+}
+.nav-mid {
+   display: flex;
+   align-items: center;
+   gap: 20px;
+}
+button {
+   color: white;
+   background-color: rgb(7, 3, 65);
+   border: 2px solid gray;
+   padding: 10px 20px;
+   border-radius: 5px;
+   font-family: Arial, Helvetica, sans-serif;
+}
+
+.sub-nav {
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   background-color: rgb(81, 79, 79);
+   padding: 20px;
+   gap: 30px;
+}
+.sub-nav a {
+   color: rgb(203, 200, 200);
+
+}
+.sub-nav a:hover {
+   color: white;
+}
+.hero {
+   min-height: 100vh;
+   background-image: url("images/hero-bg.png");
+   background-size: cover;
+   background-position: center;
+   background-repeat: no-repeat;
+   color: white;
+   padding: 60px;
+   position: relative;
+}
+.hero-button {
+   background-color: white;
+   color: red;
+   font-weight: bold;
+   border: none;
+   cursor: pointer;
+   position: absolute;
+   bottom: 10px;
+}
+.hero-button:hover {
+   color: black;
+}
+h1 {
+   font-size: 40px;
+   font-family: 'Times New Roman', Times, serif;
+}
+.badge {
+   background-color: rgb(239, 107, 129);
+   padding: 10px;
+   border-radius: 10px;
+   font-size: 30px;
+}
